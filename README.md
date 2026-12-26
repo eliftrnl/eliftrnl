@@ -14,7 +14,7 @@ A deep learning project that turns formula images into LaTeX, renders the result
 
 ### [Mevzuat Asistanı](https://github.com/eliftrnl/mevzuat-asistani): a RAG assistant for banking regulations
 
-It finds the right articles in Turkish banking regulations and answers questions using those passages. It tags article numbers, re-ranks the search results and keeps confidential documents in a separate vector database.
+It finds the right articles in Turkish banking regulations and answers questions using those passages. It tags article numbers, re-ranks the search results and keeps confidential documents in a separate vector database. I built it during my VakıfBank internship.
 
 `Python` `LangChain` `ChromaDB` `Streamlit` `Groq API`
 
@@ -22,7 +22,7 @@ It finds the right articles in Turkish banking regulations and answers questions
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Decision Tree Management](https://github.com/eliftrnl/decision-tree) | Full-stack app to manage decision tables, with Excel, CSV and JSON import and export | C#, ASP.NET Core, Angular, MySQL |
+| [Decision Tree Management](https://github.com/eliftrnl/decision-tree) | Full-stack app to manage decision tables, with Excel, CSV and JSON import and export. Built during my VakıfBank internship | C#, ASP.NET Core, Angular, MySQL |
 | [DTN vs TCP: Earth–Mars](https://github.com/eliftrnl/dtn-vs-tcp-earth-mars) 👥 | Compares TCP and Delay-Tolerant Networking on an emulated space link. My part: network topology and contact windows | Python, Docker, Linux networking |
 | [SkyRoster](https://github.com/eliftrnl/SkyRoster_System) 👥 | Flight crew planning system. My part: the first version of the frontend screens | JavaScript, Node.js, Express, MySQL |
 | [AquaBuddy](https://github.com/eliftrnl/AquaBuddy) | Android app for tracking daily water intake | Java, Firebase |
