@@ -4,11 +4,17 @@ I'm a 4th-year Computer Engineering student at Istanbul Bilgi University, intere
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/elif-turanli-) [![Email](https://img.shields.io/badge/Email-444444?style=flat)](mailto:elif.tura764@gmail.com)
 
-## Featured project
+## Featured projects
+
+### [Render-and-Verify](https://github.com/eliftrnl/render-and-verify): from math images to LaTeX 👥
+
+A deep learning project that turns formula images into LaTeX, renders the result and checks it against the input. I fine-tuned TrOCR and Qwen2-VL (LoRA) on printed formulas. On im2latex-100k, fine-tuning raised Qwen2-VL's exact match from 16.0% to 42.8%.
+
+`PyTorch` `Transformers` `LoRA` `Vision-language models`
 
 ### [Mevzuat Asistanı](https://github.com/eliftrnl/mevzuat-asistani): a RAG assistant for banking regulations
 
-It finds the right articles in Turkish banking regulations and answers questions using only those passages. It tags article numbers, re-ranks the search results and keeps confidential documents in a separate vector database.
+It finds the right articles in Turkish banking regulations and answers questions using those passages. It tags article numbers, re-ranks the search results and keeps confidential documents in a separate vector database.
 
 `Python` `LangChain` `ChromaDB` `Streamlit` `Groq API`
 
@@ -29,7 +35,7 @@ It finds the right articles in Turkish banking regulations and answers questions
 | | |
 |---|---|
 | **Languages** | Python, Java, C#, JavaScript, TypeScript, SQL |
-| **AI** | RAG, LangChain, vector databases, embeddings |
+| **AI** | PyTorch, Hugging Face Transformers, LoRA fine-tuning, RAG, LangChain, vector databases |
 | **Backend and data** | ASP.NET Core, Node.js, Express, MySQL, Firebase |
 | **Frontend and mobile** | Angular, Streamlit, Android |
 | **Tools** | Git, Docker, GitHub Actions |
